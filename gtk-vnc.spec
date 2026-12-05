@@ -22,7 +22,7 @@
 
 Summary:	A VNC viewer widget for GTK
 Name:		gtk-vnc
-Version:	1.6.0
+Version:	1.6.1
 Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
